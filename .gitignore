@@ -1,0 +1,26 @@
+# Keil
+firmware/MDK-ARM/Objects/
+firmware/MDK-ARM/Listings/
+firmware/MDK-ARM/DebugConfig/
+firmware/MDK-ARM/*.uvoptx
+firmware/MDK-ARM/*.uvguix.*
+firmware/MDK-ARM/build_log.txt
+*.o
+*.d
+*.crf
+*.axf
+*.lnp
+*.dep
+*.htm
+*.map
+*.lst
+
+# GCC
+firmware/build/
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
